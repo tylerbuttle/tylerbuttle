@@ -137,7 +137,11 @@ $ run life-cycle --checklist
 
 <!-- activity:start -->
 
-Updated daily.
+```text
+890 contributions in the last year, by week
+
+▁▁▁▁ ▁▁▁▃▂▁  ▁▃▂   ▁▁ ▁▁▂▂ ▇   ▁▁▁▃▁▂▁▁  ▁  ▁▂▅▁▃▅█▂
+```
 
 <!-- activity:end -->
 
