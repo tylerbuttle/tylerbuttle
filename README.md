@@ -36,7 +36,8 @@ public sealed class TylerButtle : ISoftwareDeveloper
 
     public string[] Languages    => ["C#", "C++", "C", "Python"];
     public string[] Frameworks   => [".NET", "MFC", "Visual C++", "PySide6"];
-    public string[] Devices      => ["Data acquisition", "Instrument control", "USB HID", "Sensor integration"];
+    public string[] Devices      => ["Data acquisition", "Instrument control",
+                                     "USB HID", "Sensor integration"];
     public string[] Applications => ["Desktop", "Web", "Cloud", "Legacy rewrites"];
 
     // The full life cycle, start to finish.
