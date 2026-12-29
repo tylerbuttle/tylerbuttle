@@ -5,16 +5,36 @@
 
 ## Tyler Buttle
 
+```text
+// SOFTWARE ENGINEERING
+
+ _____     _           ___      _   _   _
+|_   _|  _| |___ _ _  | _ )_  _| |_| |_| |___
+  | || || | / -_) '_| | _ \ || |  _|  _| / -_)
+  |_| \_, |_\___|_|   |___/\_,_|\__|\__|_\___|
+      |__/
+
+     /\             /\             /\             /\
+    /  \   _       /  \   _       /  \   _       /  \   _
+___/    \_/ \_____/    \_/ \_____/    \_/ \_____/    \_/ \__
+```
+
 **Founder & CEO, [Specialty Measures Inc.](https://www.specialtymeasures.com/pages/about-us)** · Kingston, Ontario, Canada
 
 I build software that works with instruments, sensors and measurement data. Through Specialty Measures Inc. in Kingston, Ontario, I take on custom projects for clinical, forensic and research settings, from the first requirements through long-term support.
 
 ### Skills
 
-- **Languages:** C#, C++, C, Python
-- **Frameworks:** .NET, MFC, Visual C++, PySide6
-- **Devices and data:** data acquisition, instrument control, USB HID, sensor integration
-- **Applications:** desktop, web, cloud, legacy rewrites
+```text
+| Languages         [ C# ] [ C++ ] [ C ] [ Python ]
+
+| Frameworks        [ .NET ] [ MFC ] [ Visual C++ ] [ PySide6 ]
+
+| Devices and data  [ Data acquisition ] [ Instrument control ]
+|                   [ USB HID ] [ Sensor integration ]
+
+| Applications      [ Desktop ] [ Web ] [ Cloud ] [ Legacy rewrites ]
+```
 
 ### What I work on
 
@@ -24,21 +44,30 @@ I build software that works with instruments, sensors and measurement data. Thro
 - **Testing and assessment:** applications built around standardized procedures
 - **Modernization:** upgrading or rewriting older, unsupported software
 
-See [custom software services](https://www.specialtymeasures.com/pages/custom-software-development).
+<a href="https://www.specialtymeasures.com/pages/custom-software-development"><kbd>Custom software services →</kbd></a>
 
 ### Full life cycle
 
-1. Requirements
-2. Design
-3. Build
-4. Validation
-5. Deployment
-6. Support
+From first requirements to long-term support, one step at a time:
+
+```text
+     [1]=>------(2)--------(3)--------(4)--------(5)--------(6)
+     [1]========[2]=>------(3)--------(4)--------(5)--------(6)
+     [1]========[2]========[3]=>------(4)--------(5)--------(6)
+     [1]========[2]========[3]========[4]=>------(5)--------(6)
+     [1]========[2]========[3]========[4]========[5]=>------(6)
+     [1]========[2]========[3]========[4]========[5]========[6]
+
+Requirements  Design      Build   Validation Deployment   Support
+
+      ^                                                      |
+      +-----------------<  then it repeats  <----------------+
+```
 
 ### Get in touch
 
 My repositories are private because most of this is client and product work. If you have a project in mind, I'm happy to talk it through.
 
-[Tyler Buttle on LinkedIn](https://www.linkedin.com/in/tylerbuttle) · [Contact](https://www.specialtymeasures.com/pages/contact) · [specialtymeasures.com](https://www.specialtymeasures.com/)
+<a href="https://www.linkedin.com/in/tylerbuttle"><kbd>Tyler Buttle on LinkedIn →</kbd></a> <a href="https://www.specialtymeasures.com/pages/contact"><kbd>Contact →</kbd></a> <a href="https://www.specialtymeasures.com/"><kbd>Website →</kbd></a>
 
 </details>
