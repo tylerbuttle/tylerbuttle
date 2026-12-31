@@ -31,18 +31,18 @@ A small C# program in this repository cleans a simulated sensor signal, then che
 
 <!-- signal:start -->
 
-Today's example: **22.7 dB** less noise, **12 ms** delay added, **38 of 38** beats found.
+Today's example: **21.7 dB** less noise, **12 ms** delay added, **43 of 43** beats found.
 
 | ID | Requirement | Limit | Worst result | Test |
 | :-- | :-- | :-- | :-- | :-- |
 | R1 | Block 60 Hz mains interference | at least 40 dB | 49 dB | Pass |
-| R2 | Improve signal against noise | at least 12 dB | 16.5 dB | Pass |
+| R2 | Improve signal against noise | at least 12 dB | 16.3 dB | Pass |
 | R3 | Add little delay | at most 25 ms | 12 ms | Pass |
-| R4 | Miss no beats, invent none | 1 error in 1,000 | 0 in 18,805 | Pass |
+| R4 | Miss no beats, invent none | 1 error in 1,000 | 0 in 18,876 | Pass |
 | R5 | Report every lost sample | 0 hidden | 0 hidden | Pass |
 | R6 | Give the same answer every time | 0 changes | 0 changes | Pass |
 
-Worst result across 500 simulated recordings. Last run 2026-12-30.
+Worst result across 500 simulated recordings. Last run 2026-12-31.
 
 <!-- signal:end -->
 
