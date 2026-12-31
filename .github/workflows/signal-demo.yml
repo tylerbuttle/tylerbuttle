@@ -1,0 +1,38 @@
+name: Signal demo
+
+on:
+  schedule:
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "signal-demo/**"
+      - ".github/workflows/signal-demo.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: signal-demo
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "10.0.x"
+      - name: Run the demo and check the requirements
+        run: dotnet run -c Release --project signal-demo -- .
+      - name: Publish the results
+        run: |
+          git add README.md assets/signal.svg assets/signal-phone.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update signal demo results"
+          git push

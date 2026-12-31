@@ -1,0 +1,14 @@
+{
+  "": {
+    "left": 44,
+    "right": 816,
+    "top": 755,
+    "narrow": false
+  },
+  "-phone": {
+    "left": 24,
+    "right": 416,
+    "top": 869,
+    "narrow": true
+  }
+}
