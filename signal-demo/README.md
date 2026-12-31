@@ -46,3 +46,7 @@ dotnet run -c Release -- .. 2026-12-30
 ```
 
 That also rewrites the charts and table in this copy of the repository.
+
+## Licence
+
+The code in this folder is available under the [MIT License](LICENSE). The rest of the repository, including the profile graphics and text, is not covered by it.
